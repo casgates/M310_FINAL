@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100" role="img" aria-labelledby="title desc">
+  <title id="title">NFL defensive and offensive averages by position group, 2023 to 2025</title>
+  <desc id="desc">A two-by-two matrix showing per-player averages for defensive interceptions, sacks, and total tackles, plus offensive receiving yards and receiving touchdowns, across the 2023, 2024, and 2025 seasons.</desc>
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17312a"/><stop offset="1" stop-color="#245f4a"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#17312a" flood-opacity="0.13"/></filter>
+    <style>
+      .sans { font-family: Inter, "Segoe UI", Arial, sans-serif; }
+      .ink { fill: #17312a; }
+      .muted { fill: #58716a; }
+      .white { fill: #ffffff; }
+      .metric { font-size: 18px; font-weight: 650; }
+      .value { font-size: 18px; font-weight: 750; }
+      .year { font-size: 17px; font-weight: 750; letter-spacing: .08em; }
+    </style>
+  </defs>
+  <rect width="1400" height="1100" fill="#f5f8f7"/>
+  <rect x="32" y="28" width="1336" height="1044" rx="28" fill="#ffffff" filter="url(#shadow)"/>
+  <rect x="32" y="28" width="1336" height="190" rx="28" fill="url(#hero)"/>
+  <rect x="32" y="168" width="1336" height="50" fill="url(#hero)"/>
+  <circle cx="1256" cy="105" r="66" fill="#ffffff" fill-opacity="0.07"/>
+  <circle cx="1256" cy="105" r="42" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M1234 105h44M1256 83v44M1242 91l28 28M1270 91l-28 28" stroke="#ffffff" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+  <text x="76" y="82" class="sans white" font-size="16" font-weight="750" letter-spacing="3">GATES LAB • POSITION BASELINES</text>
+  <text x="76" y="136" class="sans white" font-size="43" font-weight="800" letter-spacing="-1.2">NFL Production Averages by Position</text>
+  <text x="76" y="184" class="sans" fill="#d8eee5" font-size="20">Per-player averages from Pro-Football-Reference exports • 2023–2025</text>
+  <text x="76" y="264" class="sans muted" font-size="15" font-weight="750" letter-spacing="2">SEASON</text>
+  <rect x="190" y="242" width="136" height="42" rx="21" fill="#e5e7eb"/><text x="258" y="269" text-anchor="middle" class="sans muted year">2023</text>
+  <rect x="342" y="242" width="136" height="42" rx="21" fill="#e5e7eb"/><text x="410" y="269" text-anchor="middle" class="sans muted year">2024</text>
+  <rect x="494" y="242" width="136" height="42" rx="21" fill="#e5e7eb"/><text x="562" y="269" text-anchor="middle" class="sans muted year">2025</text>
+
+  <!-- Defensive Line -->
+  <rect x="72" y="314" width="600" height="300" rx="22" fill="#fbfdff" stroke="#d6e2de" stroke-width="2"/>
+  <rect x="72" y="314" width="600" height="12" rx="6" fill="#3b82f6"/>
+  <text x="100" y="372" class="sans ink" font-size="27" font-weight="800">Defensive Line</text><text x="100" y="402" class="sans muted" font-size="17">DE · DT · NT</text><text x="100" y="431" class="sans muted" font-size="14">Players by season: 206 · 240 · 231</text>
+  <line x1="100" y1="450" x2="644" y2="450" stroke="#d6e2de"/>
+  <text x="390" y="476" text-anchor="middle" class="sans muted year">2023</text><text x="510" y="476" text-anchor="middle" class="sans muted year">2024</text><text x="630" y="476" text-anchor="middle" class="sans muted year">2025</text>
+  <rect x="350" y="486" width="80" height="104" rx="10" fill="#edf4ff"/><rect x="470" y="486" width="80" height="104" rx="10" fill="#edf4ff"/><rect x="590" y="486" width="80" height="104" rx="10" fill="#edf4ff"/>
+  <g class="sans ink"><text x="100" y="512" class="metric">Interceptions</text><text x="100" y="548" class="metric">Sacks</text><text x="100" y="584" class="metric">Total tackles</text></g>
+  <g class="sans ink value" text-anchor="middle"><text x="390" y="512">0.044</text><text x="510" y="512">0.067</text><text x="630" y="512">0.069</text><text x="390" y="548">2.570</text><text x="510" y="548">2.571</text><text x="630" y="548">2.377</text><text x="390" y="584">25.044</text><text x="510" y="584">26.583</text><text x="630" y="584">24.857</text></g>
+
+  <!-- Linebackers -->
+  <rect x="728" y="314" width="600" height="300" rx="22" fill="#fbfefc" stroke="#d6e2de" stroke-width="2"/>
+  <rect x="728" y="314" width="600" height="12" rx="6" fill="#1f9d6a"/>
+  <text x="756" y="372" class="sans ink" font-size="27" font-weight="800">Linebackers</text><text x="756" y="402" class="sans muted" font-size="17">MLB · OLB · ILB</text><text x="756" y="431" class="sans muted" font-size="14">Players by season: 292 · 302 · 289</text>
+  <line x1="756" y1="450" x2="1300" y2="450" stroke="#d6e2de"/>
+  <text x="1046" y="476" text-anchor="middle" class="sans muted year">2023</text><text x="1166" y="476" text-anchor="middle" class="sans muted year">2024</text><text x="1286" y="476" text-anchor="middle" class="sans muted year">2025</text>
+  <rect x="1006" y="486" width="80" height="104" rx="10" fill="#e7f5ee"/><rect x="1126" y="486" width="80" height="104" rx="10" fill="#e7f5ee"/><rect x="1246" y="486" width="80" height="104" rx="10" fill="#e7f5ee"/>
+  <g class="sans ink"><text x="756" y="512" class="metric">Interceptions</text><text x="756" y="548" class="metric">Sacks</text><text x="756" y="584" class="metric">Total tackles</text></g>
+  <g class="sans ink value" text-anchor="middle"><text x="1046" y="512">0.271</text><text x="1166" y="512">0.228</text><text x="1286" y="512">0.277</text><text x="1046" y="548">1.949</text><text x="1166" y="548">1.684</text><text x="1286" y="548">1.588</text><text x="1046" y="584">42.349</text><text x="1166" y="584">41.159</text><text x="1286" y="584">43.630</text></g>
+
+  <!-- Defensive Backs -->
+  <rect x="72" y="642" width="600" height="300" rx="22" fill="#fffdf8" stroke="#d6e2de" stroke-width="2"/>
+  <rect x="72" y="642" width="600" height="12" rx="6" fill="#e4a52e"/>
+  <text x="100" y="700" class="sans ink" font-size="27" font-weight="800">Defensive Backs</text><text x="100" y="730" class="sans muted" font-size="17">CB · FS · SS · S · DB</text><text x="100" y="759" class="sans muted" font-size="14">Players by season: 337 · 370 · 384</text>
+  <line x1="100" y1="778" x2="644" y2="778" stroke="#d6e2de"/>
+  <text x="390" y="804" text-anchor="middle" class="sans muted year">2023</text><text x="510" y="804" text-anchor="middle" class="sans muted year">2024</text><text x="630" y="804" text-anchor="middle" class="sans muted year">2025</text>
+  <rect x="350" y="814" width="80" height="104" rx="10" fill="#fff3da"/><rect x="470" y="814" width="80" height="104" rx="10" fill="#fff3da"/><rect x="590" y="814" width="80" height="104" rx="10" fill="#fff3da"/>
+  <g class="sans ink"><text x="100" y="840" class="metric">Interceptions</text><text x="100" y="876" class="metric">Sacks</text><text x="100" y="912" class="metric">Total tackles</text></g>
+  <g class="sans ink value" text-anchor="middle"><text x="390" y="840">0.866</text><text x="510" y="840">0.759</text><text x="630" y="840">0.690</text><text x="390" y="876">0.286</text><text x="510" y="876">0.245</text><text x="630" y="876">0.264</text><text x="390" y="912">38.421</text><text x="510" y="912">38.878</text><text x="630" y="912">36.224</text></g>
+
+  <!-- Receivers -->
+  <rect x="728" y="642" width="600" height="300" rx="22" fill="#fbf9ff" stroke="#d6e2de" stroke-width="2"/>
+  <rect x="728" y="642" width="600" height="12" rx="6" fill="#8b5cf6"/>
+  <text x="756" y="700" class="sans ink" font-size="27" font-weight="800">Receivers</text><text x="756" y="730" class="sans muted" font-size="17">WR · TE</text><text x="756" y="759" class="sans muted" font-size="14">Players by season: 326 · 346 · 349</text>
+  <line x1="756" y1="778" x2="1300" y2="778" stroke="#d6e2de"/>
+  <text x="1046" y="804" text-anchor="middle" class="sans muted year">2023</text><text x="1166" y="804" text-anchor="middle" class="sans muted year">2024</text><text x="1286" y="804" text-anchor="middle" class="sans muted year">2025</text>
+  <rect x="1006" y="814" width="80" height="104" rx="10" fill="#f0ebff"/><rect x="1126" y="814" width="80" height="104" rx="10" fill="#f0ebff"/><rect x="1246" y="814" width="80" height="104" rx="10" fill="#f0ebff"/>
+  <g class="sans ink"><text x="756" y="850" class="metric">Receiving yards</text><text x="756" y="894" class="metric">Receiving TDs</text></g>
+  <g class="sans ink value" text-anchor="middle"><text x="1046" y="850">337.663</text><text x="1166" y="850">315.251</text><text x="1286" y="850">299.817</text><text x="1046" y="894">2.015</text><text x="1166" y="894">2.066</text><text x="1286" y="894">2.006</text></g>
+
+  <line x1="72" y1="982" x2="1328" y2="982" stroke="#d6e2de"/>
+  <text x="72" y="1012" class="sans muted" font-size="14" font-weight="750" letter-spacing="1.2">METHOD</text>
+  <text x="72" y="1037" class="sans muted" font-size="14">One row per unique PFR player ID per season; aggregate traded-player rows selected.</text>
+  <text x="72" y="1061" class="sans muted" font-size="14">Defensive metrics: interceptions, sacks, and total tackles. Offensive metrics: receiving yards and touchdowns.</text>
+</svg>

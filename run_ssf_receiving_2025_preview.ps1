@@ -1,0 +1,17 @@
+$ErrorActionPreference = 'Stop'
+$script = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'run_ssf_receiving_2023_preview.ps1')
+$rootLiteral = $PSScriptRoot.Replace("'", "''")
+$script = $script.Replace('$root = $PSScriptRoot', "`$root = '$rootLiteral'")
+$script = $script.Replace('$season = 2023', '$season = 2025')
+$script = $script.Replace('$tag = ''2023''', '$tag = ''2025''')
+$script = $script.Replace('Avg_GamesPlayed_2023', 'Avg_GamesPlayed_2025')
+$script = $script.Replace('Avg_Receptions_2023', 'Avg_Receptions_2025')
+$script = $script.Replace('Avg_Receiving_Yards_2023', 'Avg_Receiving_Yards_2025')
+$script = $script.Replace('Avg_Touchdowns_2023', 'Avg_Touchdowns_2025')
+$script = $script.Replace('SSF_Receptions_Score_2023', 'SSF_Receptions_Score_2025')
+$script = $script.Replace('SSF_RecYards_Score_2023', 'SSF_RecYards_Score_2025')
+$script = $script.Replace('SSF_TD_Score_2023', 'SSF_TD_Score_2025')
+$script = $script.Replace('SSF_Overall_Score_2023', 'SSF_Overall_Score_2025')
+$script = $script.Replace('SSF_2023_', 'SSF_2025_')
+$script = $script.Replace('Receiving_2023_SSF', 'Receiving_2025_SSF')
+Invoke-Expression $script

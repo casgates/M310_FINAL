@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="1280" viewBox="0 0 700 1280" role="img" aria-labelledby="title desc">
+  <title id="title">NFL defensive averages by position group, 2023 to 2025</title>
+  <desc id="desc">A compact supporting matrix showing one-decimal averages for interceptions, fumble recoveries, sacks, and total tackles across Defensive Line, Linebackers, and Defensive Backs.</desc>
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17312a"/><stop offset="1" stop-color="#245f4a"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#17312a" flood-opacity="0.14"/></filter>
+    <style>
+      .sans { font-family: Inter, "Segoe UI", Arial, sans-serif; }
+      .ink { fill: #17312a; }
+      .muted { fill: #58716a; }
+      .white { fill: #ffffff; }
+      .metric { font-size: 16px; font-weight: 650; }
+      .value { font-size: 16px; font-weight: 750; }
+      .year { font-size: 14px; font-weight: 750; letter-spacing: .08em; }
+    </style>
+  </defs>
+
+  <rect width="700" height="1280" fill="#f5f8f7"/>
+  <rect x="20" y="20" width="660" height="1240" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+
+  <rect x="20" y="20" width="660" height="176" rx="24" fill="url(#hero)"/>
+  <rect x="20" y="150" width="660" height="46" fill="url(#hero)"/>
+  <circle cx="602" cy="86" r="45" fill="#ffffff" fill-opacity="0.08"/>
+  <circle cx="602" cy="86" r="28" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+  <path d="M586 86h32M602 70v32M591 75l22 22M613 75l-22 22" stroke="#ffffff" stroke-opacity="0.32" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="50" y="62" class="sans white" font-size="12" font-weight="750" letter-spacing="2">GATES LAB • SUPPORTING REFERENCE</text>
+  <text x="50" y="108" class="sans white" font-size="32" font-weight="800" letter-spacing="-0.7">NFL Defensive Averages</text>
+  <text x="50" y="145" class="sans" fill="#d8eee5" font-size="16">Per-player averages • PFR exports • 2023–2025</text>
+
+  <text x="50" y="232" class="sans muted" font-size="12" font-weight="750" letter-spacing="1.6">SEASON</text>
+  <rect x="124" y="214" width="104" height="34" rx="17" fill="#e7f3ee"/><text x="176" y="236" text-anchor="middle" class="sans ink year">2023</text>
+  <rect x="240" y="214" width="104" height="34" rx="17" fill="#edf4ff"/><text x="292" y="236" text-anchor="middle" class="sans year" fill="#245da8">2024</text>
+  <rect x="356" y="214" width="104" height="34" rx="17" fill="#fff3da"/><text x="408" y="236" text-anchor="middle" class="sans year" fill="#9a6512">2025</text>
+
+  <!-- Defensive Line -->
+  <rect x="50" y="280" width="600" height="250" rx="18" fill="#fbfdff" stroke="#d6e2de" stroke-width="2"/>
+  <rect x="50" y="280" width="600" height="9" rx="4.5" fill="#3b82f6"/>
+  <text x="74" y="322" class="sans ink" font-size="23" font-weight="800">Defensive Line</text>
+  <text x="74" y="346" class="sans muted" font-size="14">DE · DT · NT</text>
+  <text x="74" y="369" class="sans muted" font-size="12">Players by season: 206 · 240 · 231</text>
+  <line x1="74" y1="385" x2="626" y2="385" stroke="#d6e2de"/>
+  <text x="374" y="407" text-anchor="middle" class="sans muted year">2023</text><text x="490" y="407" text-anchor="middle" class="sans muted year">2024</text><text x="606" y="407" text-anchor="middle" class="sans muted year">2025</text>
+  <rect x="340" y="415" width="116" height="100" rx="10" fill="#edf4ff"/><rect x="456" y="415" width="116" height="100" rx="10" fill="#edf4ff"/>
+  <g class="sans ink"><text x="74" y="437" class="metric">Interceptions</text><text x="74" y="461" class="metric">Fumble recovery</text><text x="74" y="485" class="metric">Sacks</text><text x="74" y="509" class="metric">Total tackles</text></g>
+  <g class="sans ink value" text-anchor="middle"><text x="374" y="437">0.0</text><text x="490" y="437">0.1</text><text x="606" y="437">0.1</text><text x="374" y="461">0.3</text><text x="490" y="461">0.2</text><text x="606" y="461">0.2</text><text x="374" y="485">2.6</text><text x="490" y="485">2.6</text><text x="606" y="485">2.4</text><text x="374" y="509">25.0</text><text x="490" y="509">26.6</text><text x="606" y="509">24.9</text></g>
+
+  <!-- Linebackers -->
+  <rect x="50" y="550" width="600" height="250" rx="18" fill="#fbfefc" stroke="#d6e2de" stroke-width="2"/>
+  <rect x="50" y="550" width="600" height="9" rx="4.5" fill="#1f9d6a"/>
+  <text x="74" y="592" class="sans ink" font-size="23" font-weight="800">Linebackers</text>
+  <text x="74" y="616" class="sans muted" font-size="14">MLB · OLB · ILB</text>
+  <text x="74" y="639" class="sans muted" font-size="12">Players by season: 292 · 302 · 289</text>
+  <line x1="74" y1="655" x2="626" y2="655" stroke="#d6e2de"/>
+  <text x="374" y="677" text-anchor="middle" class="sans muted year">2023</text><text x="490" y="677" text-anchor="middle" class="sans muted year">2024</text><text x="606" y="677" text-anchor="middle" class="sans muted year">2025</text>
+  <rect x="340" y="685" width="116" height="100" rx="10" fill="#e7f5ee"/><rect x="456" y="685" width="116" height="100" rx="10" fill="#e7f5ee"/>
+  <g class="sans ink"><text x="74" y="707" class="metric">Interceptions</text><text x="74" y="731" class="metric">Fumble recovery</text><text x="74" y="755" class="metric">Sacks</text><text x="74" y="779" class="metric">Total tackles</text></g>
+  <g class="sans ink value" text-anchor="middle"><text x="374" y="707">0.3</text><text x="490" y="707">0.2</text><text x="606" y="707">0.3</text><text x="374" y="731">0.4</text><text x="490" y="731">0.3</text><text x="606" y="731">0.3</text><text x="374" y="755">1.9</text><text x="490" y="755">1.7</text><text x="606" y="755">1.6</text><text x="374" y="779">42.3</text><text x="490" y="779">41.2</text><text x="606" y="779">43.6</text></g>
+
+  <!-- Defensive Backs -->
+  <rect x="50" y="820" width="600" height="250" rx="18" fill="#fffdf8" stroke="#d6e2de" stroke-width="2"/>
+  <rect x="50" y="820" width="600" height="9" rx="4.5" fill="#e4a52e"/>
+  <text x="74" y="862" class="sans ink" font-size="23" font-weight="800">Defensive Backs</text>
+  <text x="74" y="886" class="sans muted" font-size="14">CB · FS · SS · S</text>
+  <text x="74" y="909" class="sans muted" font-size="12">Players by season: 337 · 370 · 384</text>
+  <line x1="74" y1="925" x2="626" y2="925" stroke="#d6e2de"/>
+  <text x="374" y="947" text-anchor="middle" class="sans muted year">2023</text><text x="490" y="947" text-anchor="middle" class="sans muted year">2024</text><text x="606" y="947" text-anchor="middle" class="sans muted year">2025</text>
+  <rect x="340" y="955" width="116" height="100" rx="10" fill="#fff3da"/><rect x="456" y="955" width="116" height="100" rx="10" fill="#fff3da"/>
+  <g class="sans ink"><text x="74" y="977" class="metric">Interceptions</text><text x="74" y="1001" class="metric">Fumble recovery</text><text x="74" y="1025" class="metric">Sacks</text><text x="74" y="1049" class="metric">Total tackles</text></g>
+  <g class="sans ink value" text-anchor="middle"><text x="374" y="977">0.9</text><text x="490" y="977">0.8</text><text x="606" y="977">0.7</text><text x="374" y="1001">0.3</text><text x="490" y="1001">0.2</text><text x="606" y="1001">0.2</text><text x="374" y="1025">0.3</text><text x="490" y="1025">0.2</text><text x="606" y="1025">0.3</text><text x="374" y="1049">38.4</text><text x="490" y="1049">38.9</text><text x="606" y="1049">36.2</text></g>
+
+  <line x1="50" y1="1110" x2="650" y2="1110" stroke="#d6e2de"/>
+  <text x="50" y="1140" class="sans muted" font-size="12" font-weight="750" letter-spacing="1.2">METHOD</text>
+  <text x="50" y="1165" class="sans muted" font-size="12">One row per unique PFR player ID per season; aggregate traded-player rows selected.</text>
+  <text x="50" y="1187" class="sans muted" font-size="12">Generic DB rows excluded from the Defensive Backs group.</text>
+  <text x="50" y="1221" class="sans" fill="#1f7a5a" font-size="12" font-weight="750">Supporting reference for the Factors of Success analysis</text>
+</svg>
