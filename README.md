@@ -34,3 +34,5 @@ Lower values aligned with success in this sample. Complete-case sample size: 47.
 <img width="1268" height="827" alt="image" src="https://github.com/user-attachments/assets/effa3892-173f-41e7-9215-64e45d72a033" />
 
 Link to Kaggle Writeup - https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/new-writeup-1795058355548
+Click the link and download button the right hand side of GATES_FINAL.xlsx. 
+The order of the sheets should be: Overview,Raw Players, Raw Games, Raw player_career_successes, Raw combine_results, player_stats_success_defense, player_stats_success_recieving, PFR_NFL_average_stats,PFR_NFL_defensivestats_2023,PFR_NFL_defensivestats_2024,PFR_NFL_defensivestats_2025,PFR_NFL_average_receiving_stats, PFR_NFL_Receivingstats_2023,PFR_NFL_Receivingstats_2024, Checks, Decision_Log. 
